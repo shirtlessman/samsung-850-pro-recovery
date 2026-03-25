@@ -1,0 +1,22 @@
+# Firmware binaries (obtain from Samsung's official ISOs)
+*.bin
+*.enc
+*.iso
+*.img
+*.zip
+
+# Service Area dumps
+sa_image*
+
+# OS artifacts
+.DS_Store
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
+.idea/
+
+# Build artifacts
+ata_passthrough
+*.o
